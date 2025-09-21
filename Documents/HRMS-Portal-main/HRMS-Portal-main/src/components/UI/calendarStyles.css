@@ -1,0 +1,26 @@
+/* Custom calendar styles */
+.react-calendar {
+    border: none;
+    font-family: 'Inter', sans-serif;
+}
+
+.react-calendar__tile--now {
+    background: #dbeafe;
+    /* Highlight current day */
+    border-radius: 0.5rem;
+    color: #1d4ed8;
+    /* Blue text */
+}
+
+.react-calendar__tile--active {
+    background: #2563eb;
+    /* Selected day */
+    color: white;
+    border-radius: 0.5rem;
+}
+
+.react-calendar__tile:hover {
+    background: #bfdbfe;
+    /* Hover effect */
+    border-radius: 0.5rem;
+}
